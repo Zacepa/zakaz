@@ -166,7 +166,7 @@ const rows = ITEMS.map(it => {
   }
   const meta = li.querySelector('.meta');
   const inp = li.querySelector('input');
-  const [minus, plus] = li.querySelectorAll('button');
+  const [minus, plus] = li.querySelectorAll('.qty button');
   const row = {it, li, inp, meta, key: it.name.toLowerCase().replace(/ё/g,'е')};
   const set = v => {
     v = Math.max(0, Math.min(99999, Math.floor(Number(v) || 0)));
